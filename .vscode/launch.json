@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [ 
+        {
+            "name": "NCML Sandbox: Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "UTRIssue",
+            "server": "https://businesscentral.dynamics.com/3bba4148-667c-4242-b9c1-d2a2919fd2ef/Sandbox",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync"
+        }
+    ]
+}
