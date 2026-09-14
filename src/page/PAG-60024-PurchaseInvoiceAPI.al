@@ -41,7 +41,6 @@ page 60024 "Purchase Invoice Page API"
                 {
                     Caption = 'Vendor No.';
                 }
-
                 field(vendorInvoiceNo; Rec."Vendor Invoice No.")
                 {
                     Caption = 'Vendor Invoice No.';
@@ -51,7 +50,6 @@ page 60024 "Purchase Invoice Page API"
                 {
                     Caption = 'Posting Date';
                 }
-
                 field(invoiceDate; Rec."Document Date")
                 {
                     Caption = 'Invoice Date';

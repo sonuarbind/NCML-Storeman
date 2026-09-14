@@ -49,7 +49,10 @@ page 60025 "Purchase Line Subform API"
                 {
                     Caption = 'No.';
                 }
-
+                field(genbusPostingGroup; Rec."Gen. Bus. Posting Group")
+                {
+                    Caption = 'Gen. Bus. Posting Group';
+                }
                 field(description; Rec.Description)
                 {
                     Caption = 'Description';

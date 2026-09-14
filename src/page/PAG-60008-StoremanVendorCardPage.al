@@ -109,6 +109,7 @@ page 60008 "Storeman Vendor Card"
                 {
                     ToolTip = 'Specifies the vendor bank account that will be used by default on payment journal lines for export to a payment bank file.';
                 }
+               
             }
         }
         area(FactBoxes)

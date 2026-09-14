@@ -73,6 +73,7 @@ page 60014 StoremanItemCardPage
                 {
                     ToolTip = 'Specifies the unit of measure code used when you purchase the item.';
                 }
+                
             }
         }
     }

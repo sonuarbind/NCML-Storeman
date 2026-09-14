@@ -119,6 +119,7 @@ page 60004 "Storeman Customer Card Page"
                 //     ApplicationArea = All;
                 // }
 
+
             }
         }
         // area(FactBoxes)

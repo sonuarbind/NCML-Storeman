@@ -2,7 +2,7 @@
   "id": "405e06f5-87c5-481a-b091-57e5ddd4b907",
   "name": "NCML_Storeman",
   "publisher": "TCPL",
-  "version": "1.0.0.2",
+  "version": "1.0.0.16",
   "runtime": "14.0",
   "target": "Cloud",
   "application": "26.0.0.0",
@@ -133,6 +133,12 @@
       "name": "NCMSL",
       "version": "1.0.0.76",
       "publisher": "TCPL"
+    },
+    {
+      "id": "07d8e203-a905-40e8-9412-179198f5bbd6",
+      "name": "NCMLUAT-Fbts-A",
+      "version": "1.0.0.501",
+      "publisher": "Default publisher"
     }
   ],
   "idRanges": [
